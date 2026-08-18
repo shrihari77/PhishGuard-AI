@@ -1,0 +1,20 @@
+{
+    "features": [
+        "url_length",
+        "hostname_length",
+        "path_length",
+        "query_length",
+        "dot_count",
+        "hyphen_count",
+        "digit_count",
+        "special_character_count",
+        "subdomain_count",
+        "is_ip_address",
+        "is_https",
+        "suspicious_keywords",
+        "url_entropy",
+        "domain_entropy",
+        "presence_of_at",
+        "presence_of_double_slash"
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "model_name": "RandomForestClassifier",
+    "training_date": "2026-08-16T15:13:51.775283+00:00",
+    "dataset_source": "https://github.com/73Simeon/phishing-ml (phishing_site_urls.csv balanced subset)",
+    "number_of_samples": 9999,
+    "feature_count": 16,
+    "feature_names": [
+        "url_length",
+        "hostname_length",
+        "path_length",
+        "query_length",
+        "dot_count",
+        "hyphen_count",
+        "digit_count",
+        "special_character_count",
+        "subdomain_count",
+        "is_ip_address",
+        "is_https",
+        "suspicious_keywords",
+        "url_entropy",
+        "domain_entropy",
+        "presence_of_at",
+        "presence_of_double_slash"
+    ],
+    "evaluation_metrics": {
+        "accuracy": 0.8655,
+        "precision": 0.8787564766839379,
+        "recall": 0.848,
+        "f1_score": 0.8631043256997456,
+        "roc_auc": 0.9356815,
+        "confusion_matrix": [
+            [
+                883,
+                117
+            ],
+            [
+                152,
+                848
+            ]
+        ]
+    }
+}

@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite3
+
+# Node modules & React build files
+node_modules/
+dist/
+build/
+.eslintcache
+
+# OS generated
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Brain / Temp files
+.system_generated/
+*.log
+test.pptx
